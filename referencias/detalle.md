@@ -1,6 +1,6 @@
 # Detalle y código (leer solo la regla que haga falta)
 
-Fuentes: videos "How to unslop your UI" partes 1 y 2 (@gkurttech), skill deslop-ui de gwevans/skills (MIT) y aportes de Claude (x1 a x8).
+Fuentes: videos "How to unslop your UI" partes 1, 2 y 3 (@gkurttech), skill deslop-ui de gwevans/skills (MIT) y aportes de Claude (x1 a x8).
 
 ## l1 Alinear exacto
 - Web: un solo `padding` en la tarjeta o sección (`padding-inline: var(--space-4)`); los hijos sin `margin-left` propio. Filas con `display:grid; grid-template-columns: auto 1fr auto` para que ícono, texto y monto calcen en columnas.
@@ -54,6 +54,24 @@ Web: barra `position:sticky; bottom:0` con `padding-bottom:env(safe-area-inset-b
 
 ## p2 Logos
 Usar el logo oficial de cada marca según su guía (descargado al proyecto, nunca desde un CDN ajeno), con su nombre como texto alternativo.
+
+## t11 y l3 Botones parejos y sin cortes
+- Web: `.btn{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;hyphens:none;overflow-wrap:normal}`; en grupo, `display:grid;grid-auto-flow:column;grid-auto-columns:1fr`. Si el texto no entra, se acorta ("Guardar" en vez de "Guardar los cambios"), nunca se parte.
+- Android: `Button(Modifier.weight(1f))` en un `Row` y `Text(maxLines = 1, softWrap = false, textAlign = TextAlign.Center)`.
+- Windows: `HorizontalContentAlignment="Center"`, `VerticalContentAlignment="Center"` y columnas `*` iguales.
+- Prueba en 360 px y con la letra del sistema al 130 %.
+
+## a12 y a13 Íconos a color y botones que resaltan
+Íconos en color con el set y tipo de la skill iconos. Botón y fondo con tonos distintos de la paleta (por ejemplo fondo `--bg`, botón `--color-primary` o un degradado de dos tonos); revisar contraste AA.
+
+## a10 Fotos reales
+Imagen del producto con `aspect-ratio` fijo; sin foto, cuadro `--surface` con ícono de cámara del mismo tamaño (l8).
+
+## l12 Mismo ancho
+Un solo contenedor de página (`max-width` y `padding-inline` comunes) para todas las pestañas; `scrollbar-gutter:stable` para que la barra de scroll no mueva el ancho.
+
+## c1 Resaltar fila
+Web/Windows: `.fila:hover{background:var(--surface-2)}` y `:focus-visible`. Android: `Modifier.clickable` con efecto de toque (ripple).
 
 ## Notas
 - t4 choca con la plantilla de login F7 Tipografía del kit (usa MAYÚSCULAS): pasarla a tipo oración al tocarla.
