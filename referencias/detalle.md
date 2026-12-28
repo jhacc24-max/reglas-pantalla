@@ -55,16 +55,16 @@ Web: barra `position:sticky; bottom:0` con `padding-bottom:env(safe-area-inset-b
 ## p2 Logos
 Usar el logo oficial de cada marca según su guía (descargado al proyecto, nunca desde un CDN ajeno), con su nombre como texto alternativo.
 
-## t11 y l3 Botones parejos y sin cortes
+## t11 Botones parejos y sin cortes
 - Web: `.btn{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;hyphens:none;overflow-wrap:normal}`; en grupo, `display:grid;grid-auto-flow:column;grid-auto-columns:1fr`. Si el texto no entra, se acorta ("Guardar" en vez de "Guardar los cambios"), nunca se parte.
 - Android: `Button(Modifier.weight(1f))` en un `Row` y `Text(maxLines = 1, softWrap = false, textAlign = TextAlign.Center)`.
 - Windows: `HorizontalContentAlignment="Center"`, `VerticalContentAlignment="Center"` y columnas `*` iguales.
 - Prueba en 360 px y con la letra del sistema al 130 %.
 
-## a12 y a13 Íconos a color y botones que resaltan
-Íconos en color con el set y tipo de la skill iconos. Botón y fondo con tonos distintos de la paleta (por ejemplo fondo `--bg`, botón `--color-primary` o un degradado de dos tonos); revisar contraste AA.
+## a10 y a13 Botones que resaltan e íconos a color
+Íconos en color con el set y tipo de la skill iconos. Botón y fondo con tonos distintos de la paleta (por ejemplo fondo `--bg`, botón `--color-primary`, o un degradado en uno de los dos) para que el botón resalte como en relieve; revisar contraste AA.
 
-## a10 Fotos reales
+## a11 Fotos reales
 Imagen del producto con `aspect-ratio` fijo; sin foto, cuadro `--surface` con ícono de cámara del mismo tamaño (l8).
 
 ## l12 Mismo ancho
