@@ -1,9 +1,9 @@
 ---
 name: reglas-pantalla
-description: "Úsala siempre, sin que te lo pidan, al crear o cambiar una app, web, landing, PWA, app Android o Windows, pantalla, lista, formulario o menú: 52 reglas fijas para que todas las apps salgan parejas."
+description: "Úsala siempre, sin que te lo pidan, al crear o cambiar una app, web, landing, PWA, app Android o Windows, pantalla, lista, formulario o menú: 59 reglas fijas para que todas las apps salgan parejas."
 ---
 
-# Reglas de pantalla (52, todas fijas)
+# Reglas de pantalla (59, todas fijas)
 
 Responde en español. Aplica estas reglas mientras diseñas o programas, sin avisar ni preguntar. Si una no queda clara y existe el repo público jhacc24-max/reglas-pantalla, lee solo su parte en `referencias/detalle.md` (código web, Android y Windows); si no existe, aplica la regla tal como está escrita. Lo ya decidido en el proyecto (`docs-base/`, CLAUDE.md) manda; si choca con una regla, dilo en una línea.
 
@@ -73,5 +73,14 @@ Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, 
 - x7 Web: párrafos largos de 60 a 75 letras por línea.
 - x8 Diseñar cargando, vacía, error (con cómo arreglarlo) y sin conexión.
 
+## Señales de IA (que no parezca hecho por Fable)
+- s1 Páginas cortas: cada sección se gana su lugar; si dos dicen lo mismo, se juntan o se quita una.
+- s2 Títulos medidos: grandes solo en la portada, con espaciado normal de letras, nunca apretadas.
+- s3 Fondo propio: el fondo sale de la paleta de cada app, no el blanco hueso de siempre (#F7F3EC, #F3F1EA, #F4F0EA, #FBF8F4 y parecidos).
+- s4 Varios acomodos: no repetir en cada sección título a la izquierda y texto gris a la derecha; alternar con columnas, foto grande o lista.
+- s5 Franja oscura solo con motivo: una sección oscura en página clara solo si marca algo distinto, como la oferta o el cierre.
+- s6 Sin asteriscos: la condición va en la misma línea de la cifra ("100 noches de prueba en casa"), no en letra chica abajo.
+- s7 Espacios con ritmo: más aire antes de una sección importante y menos entre partes de un mismo tema, no la misma medida en todo.
+
 ## Antes de entregar
-Revisa la pantalla contra l1, x2, l8, t3, t11, a10 y a3, en 360 px: son las que más se escapan. Si una falla se repite en varias apps, propón sumarla aquí.
+Revisa la pantalla contra l1, x2, l8, t3, t11, a10 y a3, en 360 px: son las que más se escapan. Cuenta también las señales de IA (t1, t4 y s1 a s7): si la pantalla junta 3 o más, rehazla antes de mostrarla. Si una falla se repite en varias apps, propón sumarla aquí.
