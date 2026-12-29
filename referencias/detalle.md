@@ -1,6 +1,6 @@
 # Detalle y código (leer solo la regla que haga falta)
 
-Fuentes: videos "How to unslop your UI" partes 1, 2 y 3 (@gkurttech), skill deslop-ui de gwevans/skills (MIT) y aportes de Claude (x1 a x8).
+Fuentes: videos "How to unslop your UI" partes 1, 2 y 3 (@gkurttech), skill deslop-ui de gwevans/skills (MIT), video "Fable 5.2: 10 habits in UI design" (vitrulabs, s1 a s7) y aportes de Claude (x1 a x8).
 
 ## l1 Alinear exacto
 - Web: un solo `padding` en la tarjeta o sección (`padding-inline: var(--space-4)`); los hijos sin `margin-left` propio. Filas con `display:grid; grid-template-columns: auto 1fr auto` para que ícono, texto y monto calcen en columnas.
@@ -76,11 +76,11 @@ Web/Windows: `.fila:hover{background:var(--surface-2)}` y `:focus-visible`. Andr
 ## s1 a s7 Señales de IA
 Cuenta las señales en la pantalla o página terminada (t1, t4 y s1 a s7). Con 3 o más, se rehace antes de mostrarla.
 - s1 Páginas cortas: antes de entregar, lee cada sección y pregunta qué dice que otra no diga; si nada, se junta o se quita.
-- s2 Títulos medidos: `letter-spacing:normal` (nunca negativo); tamaño grande solo en la portada, en las demás secciones `clamp(1.5rem,3vw,2rem)`.
-- s3 Fondo propio: `--bg` sale de la paleta de la app (skill de colores o 08-PALETAS); revisa que no quede en #F7F3EC, #F3F1EA, #F4F0EA, #FBF8F4 o tonos hueso parecidos.
+- s2 Títulos medidos: `letter-spacing:normal` (nunca negativo); tamaño grande solo en la portada, en las demás secciones `clamp(1.5rem,3vw,2rem)`. Android: `letterSpacing = 0.sp`. Windows: `CharacterSpacing="0"`.
+- s3 Fondo propio: `--bg` sale de la paleta de la app (skill de colores o 08-PALETAS); revisa que no quede en #F7F3EC, #F3F1EA, #F4F0EA, #FBF8F4 o tonos hueso parecidos. Nunca un hex suelto: siempre el rol de la paleta.
 - s4 Varios acomodos: en una página de 4 o más secciones usa al menos 3 acomodos distintos (columnas, foto grande, lista, tarjetas).
-- s5 Franja oscura: `background:var(--color-primary-900)` solo en la sección que marca algo distinto (oferta, cierre); máximo una por página.
-- s6 Sin asteriscos: la condición va junto a la cifra en el mismo renglón; nada de `*` ni letra chica al pie.
+- s5 Franja oscura: `background:var(--color-primary-900)` solo en la sección que marca algo distinto (oferta, cierre); máximo una por página. Usa el rol de superficie invertida de la paleta y revísala en modo claro y oscuro.
+- s6 Sin asteriscos: la condición va junto a la cifra en el mismo renglón; nada de `*`, `<sup>` ni letra chica al pie; si hace falta más, va en el emergente (i) de t8.
 - s7 Espacios con ritmo: entre secciones `padding-block:clamp(4rem,10vw,8rem)` antes de lo importante y `clamp(1.5rem,4vw,3rem)` entre partes del mismo tema.
 
 ## Notas
