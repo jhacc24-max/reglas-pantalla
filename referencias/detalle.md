@@ -73,6 +73,16 @@ Un solo contenedor de página (`max-width` y `padding-inline` comunes) para toda
 ## c1 Resaltar fila
 Web/Windows: `.fila:hover{background:var(--surface-2)}` y `:focus-visible`. Android: `Modifier.clickable` con efecto de toque (ripple).
 
+## s1 a s7 Señales de IA
+Cuenta las señales en la pantalla o página terminada (t1, t4 y s1 a s7). Con 3 o más, se rehace antes de mostrarla.
+- s1 Páginas cortas: antes de entregar, lee cada sección y pregunta qué dice que otra no diga; si nada, se junta o se quita.
+- s2 Títulos medidos: `letter-spacing:normal` (nunca negativo); tamaño grande solo en la portada, en las demás secciones `clamp(1.5rem,3vw,2rem)`.
+- s3 Fondo propio: `--bg` sale de la paleta de la app (skill de colores o 08-PALETAS); revisa que no quede en #F7F3EC, #F3F1EA, #F4F0EA, #FBF8F4 o tonos hueso parecidos.
+- s4 Varios acomodos: en una página de 4 o más secciones usa al menos 3 acomodos distintos (columnas, foto grande, lista, tarjetas).
+- s5 Franja oscura: `background:var(--color-primary-900)` solo en la sección que marca algo distinto (oferta, cierre); máximo una por página.
+- s6 Sin asteriscos: la condición va junto a la cifra en el mismo renglón; nada de `*` ni letra chica al pie.
+- s7 Espacios con ritmo: entre secciones `padding-block:clamp(4rem,10vw,8rem)` antes de lo importante y `clamp(1.5rem,4vw,3rem)` entre partes del mismo tema.
+
 ## Notas
 - t4 choca con la plantilla de login F7 Tipografía del kit (usa MAYÚSCULAS): pasarla a tipo oración al tocarla.
 - a8 no quita indicadores de ventas: con ellos se decide.
