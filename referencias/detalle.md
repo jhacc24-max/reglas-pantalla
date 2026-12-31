@@ -113,3 +113,19 @@ Cuenta las señales en la pantalla o página terminada (t1, t4 y s1 a s10). Con 
 - a8 no quita indicadores de ventas: con ellos se decide.
 - Descartadas por F el 27 dic 2026 (no aplicar): bordes izquierdos de color, sin brillos ni degradados, emoji no son íconos, filtros en la dirección web, gráficos rectos con marcas cuadradas. Los íconos siguen la skill iconos.
 - Descartada por F el 29 dic 2026: fotos más apagadas en modo oscuro.
+
+## l6 Una tarjeta manda
+- Web: `.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}` y `.principal{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px}`; la cifra con `margin-left:auto;text-align:right;white-space:nowrap;font-size:36px` (las otras, 20 px). Si el monto es largo, baja sola y sigue a la derecha.
+- Android: `FlowRow(horizontalArrangement = Arrangement.SpaceBetween)` en la principal con `Text(monto, textAlign = TextAlign.End, softWrap = false)`; debajo, `Row` con dos `Card(Modifier.weight(1f))`.
+- Windows: `Grid` de 2 columnas `*,*`; la principal con `Grid.ColumnSpan="2"` y dentro columnas `*,Auto` con el monto en `HorizontalAlignment="Right"`.
+- Prueba en 360 px con S/ 1,250,000.00: el nombre y la cifra no se tocan.
+
+## l9 Cabecera de trabajo en una fila
+- Web: `.cab{display:flex;justify-content:space-between;align-items:center;gap:8px}`; título con `display:flex;align-items:center;gap:6px` e ícono de 24 px con `aria-hidden="true"`.
+- Android: `TopAppBar(title = { Row { Image(ícono, null, Modifier.size(24.dp)); Text(título) } }, actions = { Button(...) })`, sin `LargeTopAppBar`.
+- Windows: `Grid` `Auto,*,Auto`: ícono, título, botón.
+- El ícono es el mismo que tiene esa opción en el menú, a color y sin placa.
+
+## c4 El resumen antes de la lista
+- Web: fila de resumen + `<ul data-mi="recoger" data-mi-ver="3">` (micro-interacciones 46). El total sale de la base con el mismo filtro de la lista, no de sumar las 3 filas visibles.
+- Android y Windows: código en `nativo.md` de micro-interacciones, 46.
