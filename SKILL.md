@@ -1,26 +1,27 @@
 ---
-name: reglas-pantalla
-description: "Úsala siempre, sin que te lo pidan, al crear o cambiar una app, web, landing, PWA, app Android o Windows, pantalla, lista, formulario o menú: 59 reglas fijas para que todas las apps salgan parejas."
+name: "reglas-pantalla"
+description: "Úsala siempre, sin que te lo pidan, al crear o cambiar una app, web, landing, PWA, app Android o Windows, pantalla, lista, formulario o menú: 63 reglas fijas para que todas las apps salgan parejas."
 ---
 
-# Reglas de pantalla (59, todas fijas)
+# Reglas de pantalla (63, todas fijas)
 
-Responde en español. Aplica estas reglas mientras diseñas o programas, sin avisar ni preguntar. Si una no queda clara y existe el repo público jhacc24-max/reglas-pantalla, lee solo su parte en `referencias/detalle.md` (código web, Android y Windows); si no existe, aplica la regla tal como está escrita. Lo ya decidido en el proyecto (`docs-base/`, CLAUDE.md) manda; si choca con una regla, dilo en una línea.
+Responde en español. Aplica estas reglas mientras diseñas o programas, sin avisar ni preguntar. Si vas a cambiar código y en tu contexto no aparece "Reglas generales (todos los proyectos)", carga también la skill reglas-generales. Si una no queda clara y existe el repo público jhacc24-max/reglas-pantalla, lee solo su parte en `referencias/detalle.md` (código web, Android y Windows); si no existe, aplica la regla tal como está escrita. Lo ya decidido en el proyecto (`docs-base/`, CLAUDE.md) manda; si choca con una regla, dilo en una línea.
 
-Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, sin brillos ni degradados, emoji no son íconos, pestañas y filtros en la dirección, gráficos rectos con marcas cuadradas.
+Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, sin brillos ni degradados, emoji no son íconos, pestañas y filtros en la dirección, gráficos rectos con marcas cuadradas, fotos más apagadas en modo oscuro.
 
 ## Textos
 - t1 Solo el texto que hace falta para actuar; nada que explique lo obvio.
 - t2 Textos llanos: sin eslóganes, "no X sino Y" ni "¡Vamos!", ni palabras de IA ("sin esfuerzo", "desbloquea", "potencia", "revoluciona", "de vanguardia", "al siguiente nivel").
 - t3 Botón = verbo + cosa ("Cerrar caja"), nunca "OK", "Enviar", "Confirmar".
-- t4 Sin etiquetas encima del título, sin MAYÚSCULAS, sin 01/02/03.
+- t4 Sin etiquetas encima del título, sin MAYÚSCULAS, sin 01/02/03. Números 1, 2, 3 solo para pasos reales en orden ("Eliges fecha, empacas, llevamos"); las ventajas van sin número.
 - t5 Sin ¶ § ni "a · b", "a | b": separar con el diseño.
 - t6 No inventar números ni métricas: datos reales o la app real.
-- t7 Una palabra por cosa en toda la app; nada de jerga del código.
+- t7 Una palabra por cosa en toda la app; nada de jerga del código. Estados en palabras de la vida real ("Desenchufado", "Quedan 5 min", "Lo detiene una silla"), nunca códigos ni números crudos.
 - t8 Ayuda secundaria en un emergente (i), no en párrafos.
 - t9 Cada dato una sola vez por pantalla.
 - t10 Un campo, una etiqueta; texto debajo solo para el error.
 - t11 El texto de un botón nunca se corta a mitad de palabra: primero se acorta (una palabra si hace falta), y los botones de un mismo grupo van del mismo ancho y alto, con el texto centrado horizontal y verticalmente.
+- t12 Botones sin flecha: nada de "Pedir cotización →". La flecha ↗ solo en un enlace que lleva a otro sitio. Las filas tocables sí llevan su flecha (c1).
 
 ## Menos adorno
 - a2 Pocos bordes, nunca uno dentro de otro.
@@ -55,7 +56,7 @@ Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, 
 - c4 Listas largas: lo primero y "Ver más".
 
 ## Consistencia y proceso
-- p1 Mismo componente para lo mismo; el cambio va a todas las pantallas hermanas.
+- p1 Mismo componente para lo mismo; el cambio va a todas las pantallas hermanas. En cada grupo de botones, el más representativo va resaltado (relleno) y los demás en contorno, igual en toda la app.
 - p2 Logos de marcas y medios de pago (Yape, Plin, Visa) en vez del nombre, con el logo oficial.
 - p3 Letra monoespaciada solo para códigos e ID.
 - p5 Antes de un flujo nuevo, mirar cómo lo resuelven apps buenas.
@@ -69,18 +70,29 @@ Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, 
 - x3 Teclado numérico para precios y cantidades; el teclado no tapa el botón.
 - x4 Nada bajo la barra de gestos, el notch o la barra de tareas.
 - x5 En el celular, la acción principal abajo y fija en formularios largos y carritos, con el total a la vista.
-- x6 Modo oscuro: superficies más claras para elevar, sin sombras negras ni blanco puro.
+- x6 Modo oscuro con alma (no solo invertir colores):
+  - Fondo casi negro con un toque del color base de la app, nunca #000.
+  - Lo que está encima (tarjetas, ventanas) un tono más claro para elevar; sin sombras negras.
+  - Texto gris muy claro, nunca blanco puro.
+  - Colores de acento con menos saturación que en modo claro.
+  - Letra un peso más delgada que en claro (700→600, 500→400).
+  - Borde de luz de 1 px arriba de cada tarjeta (`inset 0 1px 0 rgb(255 255 255/.08)`) en lugar de borde gris.
+  - Barra lateral un tono más apagada que el contenido; vuelve a su brillo al pasar el mouse (web y Windows: hover y foco) o al tocarla (Android: mientras se usa).
+  - En pantallas de detalle con foto grande, el fondo toma un tinte suave del color de la foto (no en listas).
 - x7 Web: párrafos largos de 60 a 75 letras por línea.
-- x8 Diseñar cargando, vacía, error (con cómo arreglarlo) y sin conexión.
+- x8 Diseñar cargando, vacía, error y sin conexión. El error dice la causa y cómo arreglarlo, junto al campo ("Tu tarjeta venció en noviembre"), nunca "Algo salió mal".
 
 ## Señales de IA (que no parezca hecho por Fable)
 - s1 Páginas cortas: cada sección se gana su lugar; si dos dicen lo mismo, se juntan o se quita una.
-- s2 Títulos medidos: grandes solo en la portada, con espaciado normal de letras, nunca apretadas.
+- s2 Títulos medidos: grandes solo en la portada, con espaciado normal de letras, nunca apretadas. Para que algo entre, no se angosta la letra ni se junta el espaciado (en ningún texto): se acorta o pasa a otra línea.
 - s3 Fondo propio: el fondo sale de la paleta de cada app, no el blanco hueso de siempre (#F7F3EC, #F3F1EA, #F4F0EA, #FBF8F4 y parecidos).
 - s4 Varios acomodos: no repetir en cada sección título a la izquierda y texto gris a la derecha; alternar con columnas, foto grande o lista.
 - s5 Franja oscura solo con motivo: una sección oscura en página clara solo si marca algo distinto, como la oferta o el cierre.
 - s6 Sin asteriscos: la condición va en la misma línea de la cifra ("100 noches de prueba en casa"), no en letra chica abajo.
 - s7 Espacios con ritmo: más aire antes de una sección importante y menos entre partes de un mismo tema, no la misma medida en todo.
+- s8 Sin fondo de cuadrícula ni de puntos decorativos: el fondo es un color de la paleta (o una foto real).
+- s9 No todo entra desvaneciéndose: al abrir una pantalla, el contenido ya está; la entrada con movimiento queda solo para la portada y para lo que llega nuevo (un pedido nuevo, un mensaje).
+- s10 Letra e íconos propios: nunca dejar la letra y los íconos que trae la plantilla (Inter, Lucide grises); cada app con su fuente (fuentes-exactas) y sus íconos a color (iconos).
 
 ## Antes de entregar
-Revisa la pantalla contra l1, x2, l8, t3, t11, a10 y a3, en 360 px: son las que más se escapan. Cuenta también las señales de IA (t1, t4 y s1 a s7): si la pantalla junta 3 o más, rehazla antes de mostrarla. Si una falla se repite en varias apps, propón sumarla aquí.
+Revisa la pantalla contra l1, x2, l8, t3, t11, a10 y a3, en 360 px: son las que más se escapan. Cuenta también las señales de IA (t1, t4 y s1 a s10): si la pantalla junta 3 o más, rehazla antes de mostrarla. Si una falla se repite en varias apps, propón sumarla aquí.
