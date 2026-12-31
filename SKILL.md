@@ -41,10 +41,10 @@ Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, 
 - l3 Controles hermanos del mismo alto y tamaño.
 - l4 Lo relacionado junto; más aire entre grupos.
 - l5 Cada control junto a lo que cambia.
-- l6 Un protagonista y un solo botón principal relleno por vista.
+- l6 Un protagonista y un solo botón principal relleno por vista. En paneles, nunca 3 o 4 tarjetas iguales: la principal a todo el ancho, con su nombre a la izquierda y la cifra al doble a la derecha (si no entra en la fila, baja y sigue a la derecha); las otras, debajo y más chicas.
 - l7 3 o 4 tamaños de letra por pantalla, del token de escala.
 - l8 Sin saltos: reservar espacio de imagen, carga, hover y selección; no engrosar la letra al seleccionar.
-- l9 Lo principal se ve sin bajar en laptop de 14" y se prueba en 360 px.
+- l9 Lo principal se ve sin bajar en laptop de 14" y se prueba en 360 px. Pantallas de trabajo: cabecera de una fila, con el ícono de la opción a la izquierda del título (el mismo del menú, a color y sin placa) y su botón a la derecha, sin imagen ni descripción; la lista empieza ahí mismo. Portadas, catálogos y landing conservan su imagen grande.
 - l10 Usar el ancho antes de cortar con "…".
 - l11 Barra de scroll fina u oculta en listas internas (web y Windows).
 - l12 Todas las páginas del mismo ancho y con el mismo borde al cambiar de pestaña o sección.
@@ -53,12 +53,12 @@ Descartadas por el usuario (no aplicar): bordes izquierdos de color prohibidos, 
 - c1 La fila entera se toca, con flecha visible sin hover; se resalta al pasar el mouse (web y Windows) y al tocarla (celular).
 - c2 Nunca un modal sobre otro.
 - c3 Un solo esqueleto con la forma final; nada de "vacío" mientras carga.
-- c4 Listas largas: lo primero y "Ver más".
+- c4 Listas largas: primero una fila con cantidad y total ("12 ventas, S/ 3,192.50"), después 3 filas y un botón con el número que falta ("Mostrar 9 más"; micro-interacciones 46).
 
 ## Consistencia y proceso
 - p1 Mismo componente para lo mismo; el cambio va a todas las pantallas hermanas. En cada grupo de botones, el más representativo va resaltado (relleno) y los demás en contorno, igual en toda la app.
 - p2 Logos de marcas y medios de pago (Yape, Plin, Visa) en vez del nombre, con el logo oficial.
-- p3 Letra monoespaciada solo para códigos e ID.
+- p3 Letra monoespaciada solo para códigos e ID, con un fondo suave detrás.
 - p5 Antes de un flujo nuevo, mirar cómo lo resuelven apps buenas.
 - p6 Rediseño grande: 3 opciones y esperar la elección.
 - p7 Antes de mostrar: criticar y borrar más.
